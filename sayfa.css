@@ -1,0 +1,48 @@
+/* Alt sayfaların (mutfak-tezgahi, kafe-bankosu, merdiven, kvkk) ortak stili */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#F5F3EF;color:#1D1D1B;font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:#1D1D1B}a:hover{color:#6E604F}
+a:focus-visible,video:focus-visible{outline:2px solid #6E604F;outline-offset:3px}
+img,video{display:block;max-width:100%}
+h1,h2{margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(44px,5.4vw,72px);line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(34px,3.6vw,46px);line-height:1.1}
+h3{margin:0;font-size:18px;font-weight:600}
+p{margin:0}
+.w{max-width:1200px;margin:0 auto;padding-left:32px;padding-right:32px}
+.sec{padding-top:96px;padding-bottom:96px}
+.ust{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.marka{display:flex;align-items:center;gap:14px;text-decoration:none}
+.marka span{display:flex;align-items:baseline;gap:10px}
+.marka b{font:500 30px 'Cormorant Garamond',serif;letter-spacing:.02em}
+.marka i{font-style:normal;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#6E604F}
+nav{display:flex;gap:26px;font-size:14px}
+nav a{text-decoration:none;padding:10px 0;white-space:nowrap}
+nav a[aria-current]{border-bottom:1px solid #1D1D1B}
+.giris{padding-top:48px;padding-bottom:88px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.giris>div{display:flex;flex-direction:column;gap:26px;min-width:0}
+.giris p{font-size:18px;color:#4A4843;max-width:480px}
+.giris img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.dug{display:flex;flex-wrap:wrap;gap:16px}
+.dug a{text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.04em;padding:15px 30px;border:1px solid #1D1D1B}
+.dug a:first-child{background:#1D1D1B;color:#F5F3EF}
+.dug a:first-child:hover{background:#4A4843}
+.iki{display:grid;grid-template-columns:1fr 2fr;gap:56px}
+.liste>div{border-top:1px solid #DAD6CE;padding:22px 0;display:grid;gap:6px}
+.liste>div:first-child{border-color:#1D1D1B}
+.liste p,.metin p,.metin li{color:#4A4843}
+.koyu{background:#1D1D1B;color:#F5F3EF}.bej{background:#E9E5DD}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px;margin-top:48px}
+figure{margin:0}
+.gal img,.gal video{width:100%;aspect-ratio:1;object-fit:cover}
+.gal.dik img,.gal.dik video{aspect-ratio:3/4}
+figcaption{margin-top:12px;font-size:14px;color:#C9C5BC}
+.son{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center}
+.son div:first-child{display:grid;gap:14px;max-width:560px}
+.son p{color:#4A4843}
+.metin{max-width:760px;padding-top:40px;padding-bottom:96px;display:grid;gap:18px}
+.metin h2{font-size:30px;margin-top:22px}
+.metin ul{margin:0;padding-left:20px;display:grid;gap:8px}
+footer{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:24px 40px;justify-content:space-between;align-items:center;font-size:13px;color:#4A4843}
+@media (max-width:800px){.giris,.iki{grid-template-columns:minmax(0,1fr);gap:36px}.sec{padding-top:72px;padding-bottom:72px}nav{width:100%;overflow-x:auto;gap:22px}.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}}
